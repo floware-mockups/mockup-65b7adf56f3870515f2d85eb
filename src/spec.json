@@ -1,0 +1,180 @@
+{
+  "title": "Agenda degli eventi culturali",
+  "description": "Calendario di eventi della biblioteca con iscrizioni e disponibilità dei posti.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "eventi-in-programma",
+      "title": "Eventi in programma",
+      "description": "Agenda degli appuntamenti culturali e riepilogo dei posti disponibili.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Iscrizioni confermate",
+          "value": "94"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "46"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Luogo",
+        "Posti rimasti"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "17:00",
+          "Storie tra le nuvole",
+          "Sala Lumo",
+          "8"
+        ],
+        [
+          "13/06/2026",
+          "10:30",
+          "Laboratorio di carta",
+          "Sala Vela",
+          "6"
+        ],
+        [
+          "14/06/2026",
+          "16:00",
+          "Incontro con Nubi",
+          "Sala Lumo",
+          "12"
+        ],
+        [
+          "15/06/2026",
+          "18:00",
+          "Letture in giardino",
+          "Cortile delle Lanterne",
+          "4"
+        ],
+        [
+          "16/06/2026",
+          "11:00",
+          "Piccoli illustratori",
+          "Sala Vela",
+          "9"
+        ],
+        [
+          "17/06/2026",
+          "17:30",
+          "Racconti in viaggio",
+          "Sala Lumo",
+          "3"
+        ],
+        [
+          "18/06/2026",
+          "15:00",
+          "Officina delle parole",
+          "Sala Nubi",
+          "2"
+        ],
+        [
+          "19/06/2026",
+          "18:30",
+          "Musica e pagine",
+          "Cortile delle Lanterne",
+          "2"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Luogo",
+        "Posti rimasti"
+      ]
+    },
+    {
+      "id": "iscrizioni",
+      "title": "Iscrizioni",
+      "description": "Elenco delle iscrizioni agli eventi e del relativo stato.",
+      "metrics": [
+        {
+          "label": "Iscrizioni totali",
+          "value": "12"
+        },
+        {
+          "label": "Confermate",
+          "value": "9"
+        },
+        {
+          "label": "In attesa",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Evento",
+        "Iscrizione",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "Storie tra le nuvole",
+          "Lumo 01",
+          "Confermata"
+        ],
+        [
+          "12/06/2026",
+          "Storie tra le nuvole",
+          "Vela 02",
+          "Confermata"
+        ],
+        [
+          "13/06/2026",
+          "Laboratorio di carta",
+          "Nubi 03",
+          "In attesa"
+        ],
+        [
+          "13/06/2026",
+          "Laboratorio di carta",
+          "Lumo 04",
+          "Confermata"
+        ],
+        [
+          "14/06/2026",
+          "Incontro con Nubi",
+          "Vela 05",
+          "Confermata"
+        ],
+        [
+          "15/06/2026",
+          "Letture in giardino",
+          "Nubi 06",
+          "In attesa"
+        ],
+        [
+          "16/06/2026",
+          "Piccoli illustratori",
+          "Lumo 07",
+          "Confermata"
+        ],
+        [
+          "18/06/2026",
+          "Officina delle parole",
+          "Vela 08",
+          "In attesa"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Evento",
+        "Iscrizione",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
